@@ -1,184 +1,253 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rabies Exposure Form</title>
+
 <style>
 body {
     font-family: Arial, sans-serif;
     background: #e5e5e5;
     padding: 20px;
-}.paper { width: 700px; margin: auto; background: white; padding: 25px; border: 1px solid #000; }
-
-.row { display: flex; align-items: center; margin-bottom: 8px; font-size: 14px; }
-
-.row label { font-weight: bold; margin-right: 5px; }
-
-.line-input { border: none; border-bottom: 1px solid black; outline: none; font-size: 14px; flex: 1; padding: 2px; }
-
-.short { width: 120px; }
-
-.medium { width: 200px; }
-
-.section-title { font-weight: bold; margin-top: 20px; margin-bottom: 10px; font-size: 16px; }
-
-.indent { margin-left: 25px; }
-
-.btns { text-align: center; margin-top: 20px; }
-
-button { padding: 10px 20px; margin: 5px; border: none; cursor: pointer; font-size: 14px; }
-
-.print-btn { background: #007bff; color: white; }
-
-.clear-btn { background: #dc3545; color: white; }
-
-@media print { body { background: white; padding: 0; }
-
-.btns {
-    display: none;
 }
 
 .paper {
-    border: none;
-    width: 100%;
+    width: 700px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border: 1px solid #000;
 }
 
-} </style>
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
 
+.row label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.line-input {
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    font-size: 14px;
+    flex: 1;
+    padding: 2px;
+}
+
+.short {
+    width: 120px;
+}
+
+.medium {
+    width: 200px;
+}
+
+.section-title {
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.indent {
+    margin-left: 25px;
+}
+
+.btns {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.print-btn {
+    background: #007bff;
+    color: white;
+}
+
+.clear-btn {
+    background: #dc3545;
+    color: white;
+}
+
+@media print {
+
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .btns {
+        display: none;
+    }
+
+    .paper {
+        border: none;
+        width: 100%;
+    }
+}
+</style>
 </head>
-<body><div class="paper"><div class="row">
-    <label>Registration No:</label>
-    <input type="text" class="line-input medium" id="regno">
 
-    <label style="margin-left:20px;">Date Registered:</label>
-    <input type="date" class="line-input medium">
-</div>
+<body>
 
-<div class="row">
-    <label>Name:</label>
-    <input type="text" class="line-input" id="name">
+<div class="paper">
 
-    <label style="margin-left:20px;">Age:</label>
-    <input type="number" class="line-input short">
-</div>
-
-<div class="row">
-    <label>Address:</label>
-    <input type="text" class="line-input">
-
-    <label style="margin-left:20px;">Date of Birth:</label>
-    <input type="date" class="line-input medium">
-</div>
-
-<div class="row">
-    <label>Gender:</label>
-    <input type="text" class="line-input short">
-</div>
-
-<div class="row">
-    <label>Site Of Bite:</label>
-    <input type="text" class="line-input medium">
-</div>
-
-<div class="section-title">History of Exposure</div>
-
-<div class="indent">
     <div class="row">
-        <label>Date of Exposure:</label>
+        <label>Registration No:</label>
+        <input type="text" class="line-input medium" id="regno">
+
+        <label style="margin-left:20px;">Date Registered:</label>
         <input type="date" class="line-input medium">
     </div>
 
     <div class="row">
-        <label>Place of Exposure:</label>
+        <label>Name:</label>
+        <input type="text" class="line-input" id="name">
+
+        <label style="margin-left:20px;">Age:</label>
+        <input type="number" class="line-input short">
+    </div>
+
+    <div class="row">
+        <label>Address:</label>
+        <input type="text" class="line-input">
+
+        <label style="margin-left:20px;">Date of Birth:</label>
+        <input type="text" class="line-input medium" placeholder="MM/DD/YYYY">
+    </div>
+
+    <div class="row">
+        <label>Gender:</label>
+        <input type="text" class="line-input short">
+    </div>
+
+    <div class="row">
+        <label>Site Of Bite:</label>
         <input type="text" class="line-input medium">
     </div>
 
-    <div class="row">
-        <label>Type of Exposure:</label>
-        <input type="text" class="line-input medium">
+    <div class="section-title">History of Exposure</div>
+
+    <div class="indent">
+
+        <div class="row">
+            <label>Date of Exposure:</label>
+            <input type="date" class="line-input medium">
+        </div>
+
+        <div class="row">
+            <label>Place of Exposure:</label>
+            <input type="text" class="line-input medium">
+        </div>
+
+        <div class="row">
+            <label>Type of Exposure:</label>
+            <input type="text" class="line-input medium">
+        </div>
+
+        <div class="row">
+            <label>Source of Exposure:</label>
+            <input type="text" class="line-input medium">
+        </div>
+
     </div>
 
     <div class="row">
-        <label>Source of Exposure:</label>
-        <input type="text" class="line-input medium">
-    </div>
-</div>
-
-<div class="row">
-    <label>Category of Exposure</label>
-    <input type="text" class="line-input short">
-</div>
-
-<div class="row">
-    <label>Proof of Exposure</label>
-    <input type="text" class="line-input short">
-</div>
-
-<div class="section-title">A. Washing of Bite Wound:</div>
-<div class="row indent">
-    <input type="text" class="line-input short">
-</div>
-
-<div class="section-title">B. RIG:</div>
-<div class="row indent">
-    <input type="text" class="line-input short">
-</div>
-
-<div class="section-title">C. Anti-Rabies Vaccine</div>
-
-<div class="indent">
-    <div class="row">
-        <label>1. Generic Name:</label>
-        <input type="text" class="line-input medium" value="PVRV">
-
-        <label style="margin-left:20px;">Brand Name:</label>
-        <input type="text" class="line-input medium" value="SPEEDA">
+        <label>Category of Exposure</label>
+        <input type="text" class="line-input short">
     </div>
 
     <div class="row">
-        <label>2. Route:</label>
-        <input type="text" class="line-input short" value="ID">
+        <label>Proof of Exposure</label>
+        <input type="text" class="line-input short">
+    </div>
+
+    <div class="section-title">A. Washing of Bite Wound:</div>
+
+    <div class="row indent">
+        <input type="text" class="line-input short">
+    </div>
+
+    <div class="section-title">B. RIG:</div>
+
+    <div class="row indent">
+        <input type="text" class="line-input short">
+    </div>
+
+    <div class="section-title">C. Anti-Rabies Vaccine</div>
+
+    <div class="indent">
+
+        <div class="row">
+            <label>1. Generic Name:</label>
+            <input type="text" class="line-input medium" value="PVRV">
+
+            <label style="margin-left:20px;">Brand Name:</label>
+            <input type="text" class="line-input medium" value="SPEEDA">
+        </div>
+
+        <div class="row">
+            <label>2. Route:</label>
+            <input type="text" class="line-input short" value="ID">
+        </div>
+
+        <div class="row">
+            <label>3. D0:</label>
+            <input type="date" class="line-input medium" id="d0" onchange="generateDates()">
+
+            <label style="margin-left:20px;">D14 (IM):</label>
+            <input type="date" class="line-input medium">
+        </div>
+
+        <div class="row">
+            <label>4. D3:</label>
+            <input type="date" class="line-input medium" id="d3" readonly>
+
+            <label style="margin-left:20px;">D28/30:</label>
+            <input type="date" class="line-input medium" id="d28" readonly>
+        </div>
+
+        <div class="row">
+            <label>5. D7:</label>
+            <input type="date" class="line-input medium" id="d7" readonly>
+        </div>
+
+    </div>
+
+    <div class="row" style="margin-top:20px;">
+        <label>Status of animal 14 days after exposure</label>
+        <input type="text" class="line-input">
     </div>
 
     <div class="row">
-        <label>3. D0:</label>
-        <input type="date" class="line-input medium" id="d0" onchange="generateDates()">
-
-        <label style="margin-left:20px;">D14 (IM):</label>
-        <input type="date" class="line-input medium">
+        <label>Remarks:</label>
+        <input type="text" class="line-input">
     </div>
 
-    <div class="row">
-        <label>4. D3:</label>
-        <input type="date" class="line-input medium" id="d3" readonly>
-
-        <label style="margin-left:20px;">D28/30:</label>
-        <input type="date" class="line-input medium" id="d28" readonly>
+    <div class="btns">
+        <button class="print-btn" onclick="window.print()">Print Form</button>
+        <button class="clear-btn" onclick="clearForm()">Clear Form</button>
     </div>
 
-    <div class="row">
-        <label>5. D7:</label>
-        <input type="date" class="line-input medium" id="d7" readonly>
-    </div>
 </div>
 
-<div class="row" style="margin-top:20px;">
-    <label>Status of animal 14 days after exposure</label>
-    <input type="text" class="line-input">
-</div>
-
-<div class="row">
-    <label>Remarks:</label>
-    <input type="text" class="line-input">
-</div>
-
-<div class="btns">
-    <button class="print-btn" onclick="window.print()">Print Form</button>
-    <button class="clear-btn" onclick="clearForm()">Clear Form</button>
-</div>
-
-</div><script>
+<script>
 function generateDates() {
+
     const d0 = document.getElementById('d0').value;
 
     if (!d0) return;
@@ -200,11 +269,16 @@ function generateDates() {
 }
 
 function clearForm() {
+
     document.querySelectorAll('input').forEach(input => {
-        if(input.type !== 'button') {
+
+        if (input.type !== 'button') {
             input.value = '';
         }
+
     });
 }
-</script></body>
-</html>
+</script>
+
+</body>
+</html>        
